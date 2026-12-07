@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the MST-Charge manuscript when bibliographic details become available."
+title: "Multimodal Spatio-Temporal Modeling for Multi-City Urban Electric Vehicle Charging Demand Forecasting"
+type: software
+authors:
+  - family-names: Yu
+    given-names: Yi
+  - family-names: Tu
+    given-names: Yanqiang
+  - family-names: Yan
+    given-names: Yuzheng
+  - family-names: Li
+    given-names: Guanghao
+  - family-names: Luo
+    given-names: Wuman
+version: 0.1.0-preliminary

@@ -1,0 +1,4 @@
+# Data preparation
+Obtain the CHARGED dataset from the original publication: https://doi.org/10.1038/s41597-025-05584-7 . Follow its data-availability links and license. No raw station data or satellite images are redistributed here.
+
+The manuscript reports hourly records from 1 April to 1 July 2023 for AMS, LOA, MEL, SPO and SZH. See `cities.csv` for station and modality counts. Inputs require time-aligned hourly energy in kWh, validity masks, 1024-dimensional frozen RemoteCLIP features, 640-dimensional structured POI counts/ratios, city-normalized coordinates, and a 24-nearest-neighbor graph. Missing image views are masked, not removed. Station IDs and ordering must match all tensors. Historical window normalization must not use target-period observations. Exact raw-to-processed conversion and split manifests are pending original code release.

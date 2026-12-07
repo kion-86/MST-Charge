@@ -1,0 +1,2 @@
+# Original model implementation
+Pending release. Insert the verified original Full-A source tree, including the FullAdapter, CurrentM6 and RelativeLocation implementation, all vendor dependencies/patches, data adapters, original training and evaluation entry points, and exact run configuration. Preserve upstream attribution and licenses. Do not substitute a reconstructed architecture and label it as the code used to obtain the reported results.

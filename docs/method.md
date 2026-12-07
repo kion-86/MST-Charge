@@ -1,0 +1,4 @@
+# Method overview
+The paper describes 168-hour history partitioned into 14 non-overlapping 12-hour patches, a three-layer temporal encoder, modality-specific projections and availability-aware hard gating followed by cross-modal attention. A dual spatial expert module updates the last historical patch only, using modality-associated experts and capacity-constrained top-1 routed experts on a 24-NN graph. Earlier patches bypass spatial aggregation. Two scaled copies of the pre-spatial final patch (1.0 and 0.5) serve as future queries; a three-layer patch decoder produces two 12-hour segments. The prediction objective is masked physical-unit MAE with contrastive and load-balancing auxiliary losses.
+
+The design adapts MoST to the EV charging task. The historical selector uses a literal hard gate; this documentation does not claim a verified differentiable or straight-through gradient path. For exact operator behavior, refer to the original implementation once released.

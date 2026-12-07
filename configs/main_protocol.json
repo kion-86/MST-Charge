@@ -1,0 +1,48 @@
+{
+  "status": "manuscript summary; not executable original configuration",
+  "cities": [
+    "AMS",
+    "LOA",
+    "MEL",
+    "SPO",
+    "SZH"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "lookback_hours": 168,
+  "horizon_hours": 24,
+  "patch_hours": 12,
+  "hidden_dim": 128,
+  "encoder_layers": 3,
+  "decoder_layers": 3,
+  "heads": 4,
+  "image_dim": 1024,
+  "poi_dim": 640,
+  "location_dim": 2,
+  "neighbors": 24,
+  "distance_decay_km": 5,
+  "modality_experts": 4,
+  "routed_experts": 4,
+  "router_top_k": 1,
+  "gate_threshold": 0.8,
+  "future_query_scales": [
+    1.0,
+    0.5
+  ],
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 1e-05,
+  "gradient_clip": 1.0,
+  "batch_size": 1,
+  "max_epochs": 200,
+  "early_stopping_patience": 12,
+  "selection_metric": "validation WAPE",
+  "loss_weights": {
+    "MAE": 1.0,
+    "contrastive": 0.1,
+    "balance": 10.0
+  }
+}
